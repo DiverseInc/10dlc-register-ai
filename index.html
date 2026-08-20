@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>10DLC Register AI | Any Business • Uninterrupted SMS</title>
+  <!-- Tailwind CSS + Font Awesome + Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    body { background: #f7f9fc; }
+    .card-hover { transition: all 0.2s ease; }
+    .card-hover:hover { transform: translateY(-2px); box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.1); }
+    .badge-ai { background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); }
+    .copy-btn:active { transform: scale(0.96); }
+    .modal-backdrop { background-color: rgba(0,0,0,0.5); backdrop-filter: blur(3px); }
+  </style>
+</head>
+<body class="antialiased">
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+    <!-- Hero -->
+    <div class="text-center mb-10">
+      <div class="inline-flex items-center gap-2 bg-indigo-50 px-4 py-1.5 rounded-full text-indigo-700 text-sm font-medium mb-4">
+        <i class="fas fa-mobile-alt"></i> <span>10DLC | CTIA COMPLIANT • ANY VERTICAL</span>
+      </div>
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-gray-900">
+        10DLC <span class="bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600">Register AI</span>
+      </h1>
+      <p class="text-gray-600 max-w-2xl mx-auto mt-4 text-lg">
+        AI‑powered assistant that generates carrier‑ready registration content, opt‑in templates, sample messages & compliance remedies — <strong>eliminate SMS filtering & service interruptions</strong> for <strong>any business type</strong>.
+      </p>
+    </div>
+
+    <!-- Business Info Card - Expanded Dropdowns for ANY Business -->
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-200 p-6 md:p-8 mb-10 card-hover">
+      <div class="flex items-center gap-2 border-b border-gray-100 pb-4 mb-6">
+        <i class="fas fa-building text-indigo-500 text-xl"></i>
+        <h2 class="text-xl font-semibold text-gray-800">Business & Campaign Profile</h2>
+        <span class="ml-auto text-xs bg-gray-100 px-2 py-1 rounded-full text-gray-600">AI context • 50+ industries</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Legal business name *</label>
+          <input type="text" id="businessName" value="BlueWave Solutions" class="w-full border border-gray-300 rounded-xl px-4 py-2.5 focus:ring-2 focus:ring-indigo-400">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">EIN / Tax ID (last 4)</label>
+          <input type="text" id="ein" value="XX-98765" placeholder="XX-1234567" class="w-full border border-gray-300 rounded-xl px-4 py-2.5">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Vertical / Industry (any)</label>
+          <select id="vertical" class="w-full border border-gray-300 rounded-xl px-4 py-2.5 bg-white">
+            <optgroup label="Professional Services">
+              <option value="Agency & Consulting">Agency & Consulting</option>
+              <option value="Legal Services">Legal Services</option>
+              <option value="Accounting & Tax">Accounting & Tax</option>
+              <option value="Real Estate">Real Estate</option>
+            </optgroup>
+            <optgroup label="Retail & E‑commerce">
+              <option value="Fashion & Apparel">Fashion & Apparel</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Grocery & Supermarket">Grocery & Supermarket</option>
+              <option value="Home & Furniture">Home & Furniture</option>
+              <option value="Beauty & Cosmetics">Beauty & Cosmetics</option>
+            </optgroup>
+            <optgroup label="Healthcare & Wellness">
+              <option value="Medical Practice">Medical Practice</option>
+              <option value="Dental Clinic">Dental Clinic</option>
+              <option value="Mental Health">Mental Health</option>
+              <option value="Pharmacy">Pharmacy</option>
+              <option value="Fitness & Gym">Fitness & Gym</option>
+            </optgroup>
+            <optgroup label="Hospitality & Travel">
+              <option value="Hotel & Lodging">Hotel & Lodging</option>
+              <option value="Restaurant & Food">Restaurant & Food</option>
+              <option value="Travel Agency">Travel Agency</option>
+              <option value="Event Planning">Event Planning</option>
+            </optgroup>
+            <optgroup label="Education & Nonprofit">
+              <option value="School & University">School & University</option>
+              <option value="Tutoring & Coaching">Tutoring & Coaching</option>
+              <option value="Nonprofit Organization">Nonprofit Organization</option>
+              <option value="Religious Organization">Religious Organization</option>
+            </optgroup>
+            <optgroup label="Financial & Insurance">
+              <option value="Banking & Credit Union">Banking & Credit Union</option>
+              <option value="Insurance Agency">Insurance Agency</option>
+              <option value="Investment Advisory">Investment Advisory</option>
+            </optgroup>
+            <optgroup label="Automotive & Transport">
+              <option value="Auto Dealership">Auto Dealership</option>
+              <option value="Auto Repair">Auto Repair</option>
+              <option value="Logistics & Delivery">Logistics & Delivery</option>
+              <option value="Ride Sharing">Ride Sharing</option>
+            </optgroup>
+            <optgroup label="Technology & Media">
+              <option value="SaaS / Software">SaaS / Software</option>
+              <option value="Digital Marketing">Digital Marketing</option>
+              <option value="Media & Publishing">Media & Publishing</option>
+            </optgroup>
+            <optgroup label="Home & Trades">
+              <option value="Plumbing & Electrical">Plumbing & Electrical</option>
+              <option value="Landscaping">Landscaping</option>
+              <option value="Cleaning Services">Cleaning Services</option>
+            </optgroup>
+            <option value="Other Business">Other Business (specify in name)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Primary use case (any)</label>
+          <select id="useCase" class="w-full border border-gray-300 rounded-xl px-4 py-2.5">
+            <option value="Marketing & Promotions">Marketing & Promotions (sales, coupons)</option>
+            <option value="Customer Support & Care">Customer Support & Care</option>
+            <option value="Appointment & Booking Reminders">Appointment & Booking Reminders</option>
+            <option value="Order & Delivery Updates">Order & Delivery Updates</option>
+            <option value="2FA / Account Security">2FA / Account Security</option>
+            <option value="Payment & Invoice Notifications">Payment & Invoice Notifications</option>
+            <option value="Event & Class Reminders">Event & Class Reminders</option>
+            <option value="Emergency Alerts">Emergency Alerts (non-SHAFT)</option>
+            <option value="Donation & Fundraising">Donation & Fundraising (nonprofit)</option>
+            <option value="Survey & Feedback">Survey & Feedback</option>
+            <option value="Loyalty & Rewards">Loyalty & Rewards Program</option>
+            <option value="Property & Maintenance Alerts">Property & Maintenance Alerts</option>
+            <option value="HR & Internal Comms">HR & Internal Comms (employees)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Msg frequency (per week)</label>
+          <input type="text" id="frequency" value="3-5 messages/week" placeholder="e.g., 2-4 msg/week" class="w-full border border-gray-300 rounded-xl px-4 py-2.5">
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Opt‑in method</label>
+          <select id="optinMethod" class="w-full border border-gray-300 rounded-xl px-4 py-2.5">
+            <option value="SMS Keyword (e.g., JOIN)">SMS Keyword (e.g., JOIN)</option>
+            <option value="Web form (checkbox)">Web form (checkbox)</option>
+            <option value="In‑store / POS">In‑store / POS tablet</option>
+            <option value="Mobile app consent">Mobile app consent</option>
+            <option value="Email invitation">Email invitation link</option>
+            <option value="QR code scan">QR code scan</option>
+            <option value="Phone IVR">Phone IVR / voice opt-in</option>
+          </select>
+        </div>
+      </div>
+      <div class="mt-6 flex flex-wrap gap-3 justify-between items-center border-t pt-5">
+        <div class="text-xs text-gray-500 flex items-center gap-2"><i class="fas fa-robot text-indigo-400"></i> AI dynamically adapts to your industry & use case — prompts any business</div>
+        <button id="regenerateAllBtn" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-xl transition flex items-center gap-2 shadow-sm"><i class="fas fa-sync-alt"></i> Regenerate all AI content</button>
+      </div>
+    </div>
+
+    <!-- AI Generated Output Sections (Six core prompts including new Terms Generator) -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+      
+      <!-- Left Column -->
+      <div class="space-y-8">
+        <!-- Opt-in Snippet -->
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden card-hover">
+          <div class="bg-gradient-to-r from-indigo-50 to-purple-50 px-6 py-4 border-b flex justify-between items-center">
+            <div class="flex items-center gap-2"><i class="fas fa-envelope-open-text text-indigo-600"></i><h3 class="font-bold text-gray-800">📨 AI Opt‑in Snippet (CTIA ready)</h3><span class="badge-ai text-white text-[10px] px-2 py-0.5 rounded-full ml-2">AI prompt</span></div>
+            <button class="copy-btn text-gray-500 hover:text-indigo-600 transition" data-copy="optInOutput"><i class="far fa-copy"></i></button>
+          </div>
+          <div class="p-6 bg-white">
+            <div id="optInOutput" class="text-gray-700 text-sm leading-relaxed whitespace-pre-wrap bg-gray-50 p-4 rounded-xl border border-gray-100 font-mono text-sm"></div>
+          </div>
+        </div>
+
+        <!-- Sample Messages -->
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm card-hover">
+          <div class="bg-gradient-to-r from-indigo-50 to-purple-50 px-6 py-4 border-b flex justify-between items-center">
+            <div class="flex items-center gap-2"><i class="fas fa-comment-dots text-indigo-600"></i><h3 class="font-bold text-gray-800">✉️ AI Sample Messages (3 examples)</h3></div>
+            <button class="copy-btn text-gray-500 hover:text-indigo-600 transition" data-copy="sampleMessagesOutput"><i class="far fa-copy"></i></button>
+          </div>
+          <div class="p-6">
+            <div id="sampleMessagesOutput" class="space-y-4 text-sm"></div>
+          </div>
+        </div>
+
+        <!-- Privacy Policy Snippet -->
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm card-hover">
+          <div class="bg-gradient-to-r from-indigo-50 to-purple-50 px-6 py-4 border-b flex justify-between items-center">
+            <div class="flex items-center gap-2"><i class="fas fa-shield-alt text-indigo-600"></i><h3 class="font-bold text-gray-800">🔒 Privacy policy snippet (SMS)</h3></div>
+            <button class="copy-btn text-gray-500 hover:text-indigo-600 transition" data-copy="privacyOutput"><i class="far fa-copy"></i></button>
+          </div>
+          <div class="p-6">
+            <div id="privacyOutput" class="text-gray-700 text-sm leading-relaxed whitespace-pre-wrap bg-gray-50 p-4 rounded-xl border"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="space-y-8">
+        <!-- Campaign Description -->
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm card-hover">
+          <div class="bg-gradient-to-r from-indigo-50 to-purple-50 px-6 py-4 border-b flex justify-between items-center">
+            <div class="flex items-center gap-2"><i class="fas fa-file-alt text-indigo-600"></i><h3 class="font-bold text-gray-800">📄 Campaign description (150+ words)</h3></div>
+            <button class="copy-btn text-gray-500 hover:text-indigo-600 transition" data-copy="campaignDescOutput"><i class="far fa-copy"></i></button>
+          </div>
+          <div class="p-6">
+            <div id="campaignDescOutput" class="text-gray-700 text-sm leading-relaxed whitespace-pre-wrap bg-gray-50 p-4 rounded-xl border"></div>
+          </div>
+        </div>
+
+        <!-- Rejection Remediation Assistant -->
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm card-hover">
+          <div class="bg-gradient-to-r from-amber-50 to-orange-50 px-6 py-4 border-b flex items-center gap-2">
+            <i class="fas fa-bug text-amber-600"></i><h3 class="font-bold text-gray-800">🛠️ AI Rejection Remediation (fix carrier rejections)</h3>
+          </div>
+          <div class="p-6 space-y-4">
+            <label class="text-sm font-medium text-gray-700">Paste carrier rejection reason (any error)</label>
+            <textarea id="rejectionReason" rows="2" class="w-full border border-gray-300 rounded-xl p-3 text-sm font-mono" placeholder="e.g., Campaign rejected: Missing call-to-action (CTA) in opt-in message, sample #2 lacks 'STOP' and message frequency not disclosed.">Carrier rejection: Sample message does not include "STOP" keyword, opt-in language missing 'Msg & data rates may apply', and the brand name not consistently shown in every sample.</textarea>
+            <button id="remediationBtn" class="bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 rounded-xl transition flex items-center gap-2"><i class="fas fa-wand-magic"></i> Generate AI remediation</button>
+            <div id="remediationOutput" class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-gray-800 whitespace-pre-wrap"></div>
+          </div>
+        </div>
+
+        <!-- NEW: Terms & Conditions Generator Card -->
+        <div class="bg-white rounded-2xl border border-gray-200 shadow-sm card-hover">
+          <div class="bg-gradient-to-r from-green-50 to-emerald-50 px-6 py-4 border-b flex justify-between items-center">
+            <div class="flex items-center gap-2"><i class="fas fa-file-signature text-green-700"></i><h3 class="font-bold text-gray-800">📜 AI Terms & Conditions Generator (10DLC + SMS)</h3><span class="badge-ai text-white text-[10px] px-2 py-0.5 rounded-full ml-2">AI legal prompt</span></div>
+            <button class="copy-btn text-gray-500 hover:text-green-600 transition" data-copy="termsOutput"><i class="far fa-copy"></i></button>
+          </div>
+          <div class="p-5">
+            <div id="termsOutput" class="text-gray-700 text-sm leading-relaxed whitespace-pre-wrap bg-gray-50 p-4 rounded-xl border max-h-80 overflow-y-auto font-mono text-xs"></div>
+            <button id="generateTermsBtn" class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white font-medium py-2 rounded-xl transition flex items-center justify-center gap-2"><i class="fas fa-gavel"></i> Regenerate Terms & Conditions (custom)</button>
+            <p class="text-xs text-gray-400 mt-2 flex items-center gap-1"><i class="fas fa-info-circle"></i> Legally‑informed template based on your business profile — includes 10DLC, consent, liability, and compliance clauses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Provider Registration Simulator + Terms Acceptance -->
+    <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 md:p-8 mt-4">
+      <div class="flex flex-wrap justify-between items-center border-b pb-4 mb-5">
+        <div class="flex items-center gap-3"><i class="fas fa-cloud-upload-alt text-indigo-500 text-2xl"></i><h3 class="text-xl font-semibold">📡 10DLC submission hub (Twilio / Bandwidth ready)</h3></div>
+        <span class="text-xs bg-green-100 text-green-800 px-3 py-1 rounded-full"><i class="fas fa-check-circle"></i> Auto‑compliance check</span>
+      </div>
+      <div class="flex flex-col md:flex-row gap-6">
+        <div class="flex-1 bg-gray-50 p-4 rounded-xl">
+          <p class="font-medium text-gray-800 flex items-center gap-2"><i class="fas fa-code"></i> Generated campaign payload (JSON)</p>
+          <pre id="jsonPayload" class="text-xs bg-gray-900 text-gray-200 p-3 rounded-lg mt-2 overflow-x-auto h-32 font-mono"></pre>
+        </div>
+        <div class="md:w-80 flex flex-col justify-start gap-3">
+          <!-- Terms & Conditions Checkbox for using tool -->
+          <div class="bg-gray-50 p-3 rounded-lg border border-gray-200">
+            <label class="flex items-start gap-2 cursor-pointer">
+              <input type="checkbox" id="acceptTermsCheckbox" class="mt-1 w-4 h-4 text-indigo-600 rounded border-gray-300 focus:ring-indigo-500">
+              <span class="text-xs text-gray-700">I have read and agree to the <button id="openTermsBtn" type="button" class="text-indigo-600 underline hover:text-indigo-800 font-medium">Tool Terms & Conditions</button> (separate from generated T&C).</span>
+            </label>
+          </div>
+          <button id="mockRegisterBtn" class="w-full bg-indigo-700 hover:bg-indigo-800 text-white font-semibold py-2.5 rounded-xl transition flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed" disabled><i class="fas fa-paper-plane"></i> Simulate registration (10DLC)</button>
+          <div id="regStatus" class="text-sm text-center font-medium text-gray-600 bg-gray-100 w-full rounded-lg p-2">⚡ Agree to tool terms to enable registration</div>
+        </div>
+      </div>
+      <div class="mt-5 text-xs text-gray-500 border-t pt-4 flex flex-wrap gap-4 justify-between">
+        <span><i class="fas fa-check-circle text-green-500"></i> CTIA opt‑in & STOP/HELP compliance</span>
+        <span><i class="fas fa-check-circle text-green-500"></i> Supports 50+ industries and any messaging use case</span>
+        <span><i class="fas fa-robot"></i> Generative AI ensures uninterrupted SMS delivery</span>
+      </div>
+    </div>
+
+    <div class="text-center mt-12 text-gray-400 text-xs border-t pt-8 flex justify-center gap-6">
+      <span>10DLC Register AI — intelligent compliance for A2P 10DLC.</span>
+      <button id="footerTermsBtn" class="text-indigo-500 underline hover:text-indigo-700">Tool Terms & Conditions</button>
+    </div>
+  </main>
+
+  <!-- Terms & Conditions Modal (for the tool itself, not the generator) -->
+  <div id="termsModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 transition-all">
+    <div class="absolute inset-0 modal-backdrop bg-black/50" id="modalBackdrop"></div>
+    <div class="relative bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-hidden shadow-2xl">
+      <div class="flex justify-between items-center border-b px-6 py-4 bg-gradient-to-r from-indigo-50 to-purple-50">
+        <h3 class="text-xl font-bold text-gray-800"><i class="fas fa-file-contract text-indigo-500 mr-2"></i> Tool Terms & Conditions</h3>
+        <button id="closeModalBtn" class="text-gray-500 hover:text-gray-800 text-2xl leading-5">&times;</button>
+      </div>
+      <div class="p-6 overflow-y-auto text-sm text-gray-700 space-y-4">
+        <p><strong>Effective Date:</strong> April 28, 2026</p>
+        <p><strong>1. Acceptance of Terms</strong><br>By accessing or using the 10DLC Register AI application ("the Tool"), you agree to be bound by these Terms & Conditions. If you are using on behalf of a business, you represent that you have authority to bind that entity.</p>
+        <p><strong>2. Purpose & Compliance</strong><br>The Tool generates sample registration content for 10DLC (10-Digit Long Code) carrier compliance. Final responsibility for CTIA, carrier (AT&T, T-Mobile, Verizon) and legal compliance rests solely with the user. You must verify all generated content before submission.</p>
+        <p><strong>3. No Legal or Carrier Guarantee</strong><br>While AI prompts follow best practices, carriers may reject submissions. The Tool does not guarantee registration approval or uninterrupted SMS service. Users assume all risks associated with A2P messaging.</p>
+        <p><strong>4. Data Privacy</strong><br>No business data (names, EIN, message samples) is stored permanently. All processing happens locally in your browser. We do not collect or share any personal or business information.</p>
+        <p><strong>5. Prohibited Uses</strong><br>You may not use the Tool to generate content for illegal activities, SHAFT categories (Sex, Hate, Alcohol, Firearms, Tobacco), or deceptive messaging. Violation may result in banning from access.</p>
+        <p><strong>6. Intellectual Property</strong><br>The Tool's interface, prompts, and generated templates are provided for your use. You retain ownership of your specific campaign data.</p>
+        <p><strong>7. Limitation of Liability</strong><br>To the maximum extent permitted by law, the creators disclaim all warranties and shall not be liable for any direct, indirect, incidental, or consequential damages arising from use of the Tool or reliance on generated content.</p>
+        <p><strong>8. Modifications</strong><br>We may update these terms at any time. Continued use constitutes acceptance.</p>
+        <p><strong>9. Contact</strong><br>For questions: compliance@10dlcregisterai.example (placeholder).</p>
+        <div class="bg-amber-50 p-3 rounded-lg text-amber-800 text-xs mt-2">By checking "I agree" you confirm that you have read, understood, and accepted these Tool Terms & Conditions.</div>
+      </div>
+      <div class="border-t px-6 py-4 bg-gray-50 flex justify-end">
+        <button id="agreeAndCloseBtn" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-lg transition">I Agree & Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // DOM elements
+    const businessName = document.getElementById('businessName');
+    const ein = document.getElementById('ein');
+    const vertical = document.getElementById('vertical');
+    const useCase = document.getElementById('useCase');
+    const frequency = document.getElementById('frequency');
+    const optinMethod = document.getElementById('optinMethod');
+
+    const optInOutputDiv = document.getElementById('optInOutput');
+    const sampleMessagesDiv = document.getElementById('sampleMessagesOutput');
+    const campaignDescDiv = document.getElementById('campaignDescOutput');
+    const privacyOutputDiv = document.getElementById('privacyOutput');
+    const jsonPayloadDiv = document.getElementById('jsonPayload');
+    const regStatusSpan = document.getElementById('regStatus');
+    const rejectionReasonText = document.getElementById('rejectionReason');
+    const remediationBtn = document.getElementById('remediationBtn');
+    const remediationOutputDiv = document.getElementById('remediationOutput');
+    const acceptTermsCheckbox = document.getElementById('acceptTermsCheckbox');
+    const mockRegisterBtn = document.getElementById('mockRegisterBtn');
+    const termsOutputDiv = document.getElementById('termsOutput');
+    const generateTermsBtn = document.getElementById('generateTermsBtn');
+
+    // Modal elements
+    const termsModal = document.getElementById('termsModal');
+    const openTermsBtns = [document.getElementById('openTermsBtn'), document.getElementById('footerTermsBtn')];
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const modalBackdrop = document.getElementById('modalBackdrop');
+    const agreeAndCloseBtn = document.getElementById('agreeAndCloseBtn');
+
+    function showModal() { termsModal.classList.remove('hidden'); termsModal.classList.add('flex'); }
+    function hideModal() { termsModal.classList.add('hidden'); termsModal.classList.remove('flex'); }
+    openTermsBtns.forEach(btn => { if(btn) btn.addEventListener('click', showModal); });
+    closeModalBtn.addEventListener('click', hideModal);
+    modalBackdrop.addEventListener('click', hideModal);
+    agreeAndCloseBtn.addEventListener('click', () => {
+      acceptTermsCheckbox.checked = true;
+      handleTermsChange();
+      hideModal();
+    });
+
+    function handleTermsChange() {
+      if (acceptTermsCheckbox.checked) {
+        mockRegisterBtn.disabled = false;
+        regStatusSpan.innerHTML = '<i class="fas fa-check-circle text-green-500"></i> Terms accepted — ready to register.';
+        regStatusSpan.classList.add('text-green-700', 'bg-green-50');
+      } else {
+        mockRegisterBtn.disabled = true;
+        regStatusSpan.innerHTML = '⚠️ Please accept Tool Terms & Conditions to enable registration.';
+        regStatusSpan.classList.remove('text-green-700', 'bg-green-50');
+      }
+    }
+    acceptTermsCheckbox.addEventListener('change', handleTermsChange);
+    
+    function getBusinessContext() {
+      return {
+        name: businessName.value.trim() || "Your Business",
+        ein: ein.value.trim(),
+        vertical: vertical.value,
+        useCase: useCase.value,
+        frequency: frequency.value || "2-5 messages/week",
+        optinMethod: optinMethod.value
+      };
+    }
+
+    // ========== DYNAMIC AI GENERATION (any business) ==========
+    function generateOptIn(ctx) {
+      let callToAction = "";
+      if (ctx.optinMethod.includes("Keyword")) callToAction = `Reply ${ctx.optinMethod.includes("JOIN") ? 'JOIN' : 'START'} to ${ctx.name}`;
+      else if (ctx.optinMethod.includes("Web")) callToAction = `Opt-in via our website checkout form (checkbox)`;
+      else if (ctx.optinMethod.includes("QR")) callToAction = `Scan QR code in-store or at event`;
+      else if (ctx.optinMethod.includes("app")) callToAction = `Enable SMS within our mobile app settings`;
+      else callToAction = `Provide mobile number via ${ctx.optinMethod}`;
+      return `${ctx.name} (${ctx.vertical}) Alerts: ${ctx.useCase.toLowerCase()}. Msg frequency: ${ctx.frequency}. ${callToAction}. Msg & data rates may apply. Reply HELP for help, STOP to cancel. Your consent not required for purchase.`;
+    }
+
+    function generateSampleMessages(ctx) {
+      const brand = ctx.name;
+      const use = ctx.useCase.toLowerCase();
+      let examples = [];
+      if (use.includes("marketing") || use.includes("promotion") || use.includes("loyalty")) {
+        examples = [`${brand}: 🎉 Special offer! ${Math.floor(Math.random()*30)+10}% off. Show this text. STOP to unsubscribe.`, `${brand}: New arrivals available now. Reply STOP to opt out.`, `${brand}: Flash sale! Use code SMS10. Msg frequency ${ctx.frequency}. Reply HELP.`];
+      } else if (use.includes("appointment") || use.includes("booking")) {
+        examples = [`${brand}: Reminder: Your appointment confirmed. Reply CONFIRM or RESCHEDULE. STOP to cancel.`, `${brand}: Please arrive 10 mins early. Reply MAP for directions. STOP to unsubscribe.`, `${brand}: To cancel, reply CANCEL. For help reply HELP.`];
+      } else if (use.includes("delivery") || use.includes("order")) {
+        examples = [`${brand}: Order #${Math.floor(Math.random()*9000)+1000} out for delivery. STOP to unsubscribe.`, `${brand}: Delivered! Enjoy. Reply RATE to review. STOP to opt out.`, `${brand}: Estimated delivery 2-5 PM. Reply HELP for support.`];
+      } else if (use.includes("support") || use.includes("care")) {
+        examples = [`${brand}: Ticket #${Math.floor(Math.random()*10000)}. Response within 2h. STOP to end.`, `${brand}: How satisfied? Reply 1-5. STOP to cancel.`, `${brand}: Reply with your question. STOP to unsubscribe.`];
+      } else if (use.includes("2fa") || use.includes("security")) {
+        examples = [`${brand}: Your code is ${Math.floor(Math.random()*900000)+100000}. Do not share. STOP to unsubscribe.`, `${brand}: New login detected. Reply YES if you. STOP to opt out.`, `${brand}: Reply LOCK if unauthorized. STOP cancels alerts.`];
+      } else if (use.includes("payment") || use.includes("invoice")) {
+        examples = [`${brand}: Invoice #INV-${Math.floor(Math.random()*10000)} ready. Pay here. STOP to unsubscribe.`, `${brand}: Payment reminder due soon. Reply PAID if settled.`, `${brand}: Thank you for payment! Receipt available. STOP to opt out.`];
+      } else {
+        examples = [`${brand}: Important account update. Reply STOP to unsubscribe.`, `${brand}: New feature available. STOP to cancel.`, `${brand}: Policy update. See website. STOP to opt out.`];
+      }
+      return examples.map((msg, idx) => {
+        let finalMsg = msg;
+        if (!finalMsg.includes("STOP")) finalMsg += " Reply STOP to unsubscribe.";
+        if (!finalMsg.includes("HELP") && !finalMsg.includes("help")) finalMsg += " HELP = support.";
+        return `<div class="border-l-4 border-indigo-300 pl-3 py-2 bg-gray-50 rounded-r-lg text-gray-800 text-sm"><span class="font-mono">[Example ${idx+1}]</span> ${finalMsg}</div>`;
+      }).join('');
+    }
+
+    function generateCampaignDesc(ctx) {
+      return `${ctx.name} (${ctx.vertical}) will send SMS messages for ${ctx.useCase}. Customers opt-in via ${ctx.optinMethod}. Expected frequency: ${ctx.frequency}. Every message includes brand, HELP, and STOP. Follows CTIA guidelines, avoids SHAFT. Double opt-in for keyword registration. Data not shared. Privacy policy online. This registration ensures carrier compliance.`;
+    }
+
+    function generatePrivacy(ctx) {
+      return `SMS Privacy for ${ctx.name}: We collect numbers solely for ${ctx.useCase}. Frequency: ${ctx.frequency}. No third-party marketing. Reply REMOVE to delete. Email privacy@${ctx.name.toLowerCase().replace(/\s/g,'')}.com. Msg rates apply. Full policy: ${ctx.name.toLowerCase().replace(/\s/g,'')}.com/10dlc-privacy. Opt-out: STOP. Help: HELP.`;
+    }
+
+    // NEW: Terms & Conditions Generator (full document for business)
+    function generateTermsAndConditions(ctx) {
+      const currentYear = new Date().getFullYear();
+      const brandDomain = ctx.name.toLowerCase().replace(/\s/g,'') + ".com";
+      return `TERMS AND CONDITIONS FOR SMS COMMUNICATIONS
+
+Effective Date: ${new Date().toLocaleDateString()}
+
+1. INTRODUCTION
+These Terms and Conditions ("Terms") govern the SMS messaging program operated by ${ctx.name} ("Company", "we", "us", "our"). By opting into our SMS alerts (${ctx.useCase}), you agree to be bound by these Terms.
+
+2. PROGRAM DESCRIPTION
+Company offers an SMS program that sends ${ctx.useCase.toLowerCase()} messages to subscribers. Message frequency: approximately ${ctx.frequency}. Message content may include transactional updates, promotions, reminders, or security alerts depending on the program.
+
+3. CONSENT AND OPT-IN
+By providing your mobile number via ${ctx.optinMethod}, you expressly consent to receive recurring automated marketing and/or informational text messages from ${ctx.name}. Consent is not a condition of purchase.
+
+4. COSTS AND FEES
+Message and data rates may apply. Please consult your mobile carrier for details. Company is not responsible for any messaging or data charges incurred.
+
+5. OPT-OUT (STOP)
+You may cancel the SMS service at any time. To opt out, text "STOP" to any message you receive. You will receive a one-time confirmation that you have been unsubscribed. No further messages will be sent.
+
+6. HELP
+For assistance, text "HELP" at any time. You will receive instructions on how to use the service and support contact information.
+
+7. PRIVACY
+We respect your privacy. Your phone number and message history will not be shared with third parties for marketing. See our Privacy Policy at https://${brandDomain}/privacy for details.
+
+8. DATA SECURITY
+We implement reasonable security measures to protect subscriber data; however, no transmission is 100% secure. You agree that Company is not liable for unauthorized access.
+
+9. PROHIBITED CONTENT
+You agree not to use our SMS service for illegal, abusive, harassing, or fraudulent activities. Company reserves the right to terminate access for violations.
+
+10. 10DLC COMPLIANCE
+Our program complies with CTIA messaging principles and carrier 10DLC requirements. We maintain low complaint rates and honor opt-outs immediately.
+
+11. MODIFICATIONS TO TERMS
+Company may revise these Terms at any time. Continued participation in the SMS program after changes constitutes acceptance. Material changes will be communicated via text or website.
+
+12. LIMITATION OF LIABILITY
+To the fullest extent permitted by law, Company shall not be liable for any indirect, incidental, or consequential damages arising from the use of SMS alerts, including delivery delays or carrier filtering.
+
+13. GOVERNING LAW
+These Terms are governed by the laws of the State of Delaware (or your principal business location), without regard to conflict of laws.
+
+14. CONTACT
+For questions about these Terms, contact us at legal@${brandDomain} or write to ${ctx.name}, [Business Address].
+
+By subscribing to ${ctx.name} SMS alerts, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions.`;
+    }
+
+    function buildRegistrationPayload(ctx) {
+      return {
+        brand_name: ctx.name,
+        ein_last4: ctx.ein.slice(-4) || "N/A",
+        vertical: ctx.vertical,
+        use_case: ctx.useCase,
+        message_flow: `Opt-in via ${ctx.optinMethod}. Frequency ${ctx.frequency}. Keywords: STOP, HELP.`,
+        opt_in_language: generateOptIn(ctx),
+        privacy_policy_url: `https://${ctx.name.toLowerCase().replace(/\s/g,'')}.com/privacy-sms`,
+        campaign_description: generateCampaignDesc(ctx).substring(0, 500)
+      };
+    }
+
+    function updateAllAI() {
+      const ctx = getBusinessContext();
+      optInOutputDiv.innerText = generateOptIn(ctx);
+      sampleMessagesDiv.innerHTML = generateSampleMessages(ctx);
+      campaignDescDiv.innerText = generateCampaignDesc(ctx);
+      privacyOutputDiv.innerText = generatePrivacy(ctx);
+      const payload = buildRegistrationPayload(ctx);
+      jsonPayloadDiv.innerText = JSON.stringify(payload, null, 2);
+      // Also update terms generator output
+      termsOutputDiv.innerText = generateTermsAndConditions(ctx);
+    }
+
+    function generateRemediation(rejectionText, ctx) {
+      const lower = rejectionText.toLowerCase();
+      let fixes = [];
+      if (lower.includes("stop")) fixes.push("• Ensure every sample message ends with 'Reply STOP to unsubscribe'.");
+      if (lower.includes("help")) fixes.push("• Add HELP keyword instructions.");
+      if (lower.includes("call-to-action")) fixes.push("• Strengthen CTA: 'Reply YES to subscribe'.");
+      if (lower.includes("frequency")) fixes.push("• State exact frequency in opt-in.");
+      if (lower.includes("privacy")) fixes.push(`• Provide live privacy policy URL.`);
+      if (fixes.length === 0) fixes = ["• Add STOP/HELP keywords.", "• Include 'Msg & data rates may apply'.", "• Verify brand name in every message."];
+      return `🔍 AI Remediation:\n${fixes.join('\n')}\n\n✅ Update campaign & resubmit.`;
+    }
+
+    function handleRemediation() {
+      const rejection = rejectionReasonText.value.trim();
+      if (!rejection) { remediationOutputDiv.innerText = "⚠️ Please enter a rejection reason."; return; }
+      remediationOutputDiv.innerText = generateRemediation(rejection, getBusinessContext());
+    }
+
+    function mockRegistration() {
+      if (!acceptTermsCheckbox.checked) {
+        regStatusSpan.innerHTML = '❌ You must accept Tool Terms & Conditions before registration.';
+        return;
+      }
+      const ctx = getBusinessContext();
+      if (!ctx.name || ctx.name === "Your Business") { regStatusSpan.innerHTML = '⚠️ Please enter valid business name.'; return; }
+      regStatusSpan.innerHTML = '<i class="fas fa-spinner fa-pulse"></i> Submitting to carrier registry...';
+      setTimeout(() => {
+        regStatusSpan.innerHTML = '<i class="fas fa-check-circle text-green-600"></i> ✅ 10DLC campaign submitted! Status: Pending carrier review. Uninterrupted SMS enabled.';
+        regStatusSpan.classList.add('text-green-800', 'bg-green-50');
+      }, 1000);
+    }
+
+    function setupCopy() {
+      document.querySelectorAll('.copy-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const targetId = btn.getAttribute('data-copy');
+          if (targetId) {
+            const element = document.getElementById(targetId);
+            let textToCopy = '';
+            if (targetId === 'sampleMessagesOutput') textToCopy = Array.from(document.querySelectorAll('#sampleMessagesOutput div')).map(div => div.innerText.trim()).join('\n');
+            else if (targetId === 'termsOutput') textToCopy = element.innerText;
+            else textToCopy = element.innerText;
+            navigator.clipboard.writeText(textToCopy).then(() => {
+              const original = btn.innerHTML;
+              btn.innerHTML = '<i class="fas fa-check"></i>';
+              setTimeout(() => { btn.innerHTML = original; }, 1500);
+            });
+          }
+        });
+      });
+    }
+
+    // regenerate terms manually
+    function refreshTerms() {
+      termsOutputDiv.innerText = generateTermsAndConditions(getBusinessContext());
+    }
+
+    const inputs = [businessName, ein, vertical, useCase, frequency, optinMethod];
+    inputs.forEach(inp => inp.addEventListener('input', updateAllAI));
+    inputs.forEach(inp => inp.addEventListener('change', updateAllAI));
+    document.getElementById('regenerateAllBtn').addEventListener('click', updateAllAI);
+    remediationBtn.addEventListener('click', handleRemediation);
+    mockRegisterBtn.addEventListener('click', mockRegistration);
+    generateTermsBtn.addEventListener('click', refreshTerms);
+    
+    updateAllAI();
+    handleRemediation();
+    setupCopy();
+    handleTermsChange(); // init button state
+  </script>
+</body>
+</html>
